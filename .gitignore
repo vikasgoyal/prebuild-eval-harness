@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+.env
+.env.*
+!.env.example
+
+model-responses.html
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
